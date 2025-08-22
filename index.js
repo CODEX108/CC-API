@@ -110,7 +110,6 @@ app.get("/handle/:handle", async (req, res) => {
 
 app.get("/", (req, res) => {
   res.render("home");
-  // res.status(200).send("Hi you are at right endpoint just add /handle_of_user at the end of url Github-repo(https://github.com/deepaksuthar40128/Codechef-API) Thanks for 🌟");
 });
 
 app.get("/:handle", (req, res) => {
